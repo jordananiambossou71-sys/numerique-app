@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Services | Sky Digital</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#020617;
+    color:white;
+    overflow-x:hidden;
+}
+
+/* HEADER */
+
+header{
+    background:linear-gradient(135deg,#021024,#042b5e);
+    text-align:center;
+    padding:80px 20px;
+}
+
+header h1{
+    font-size:60px;
+    color:#2196f3;
+    margin-bottom:15px;
+}
+
+header p{
+    max-width:900px;
+    margin:auto;
+    line-height:1.8;
+    color:#cbd5e1;
+}
+
+/* SERVICES */
+
+.services{
+    width:90%;
+    max-width:1300px;
+    margin:auto;
+    padding:70px 0;
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:#0f172a;
+    border:1px solid rgba(33,150,243,.3);
+    border-radius:20px;
+    padding:30px;
+    transition:.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 25px rgba(33,150,243,.4);
+}
+
+.card i{
+    font-size:50px;
+    color:#2196f3;
+    margin-bottom:20px;
+}
+
+.card h2{
+    margin-bottom:15px;
+    color:#2196f3;
+}
+
+.card p{
+    line-height:1.8;
+    color:#e2e8f0;
+}
+
+/* AVANTAGES */
+
+.avantages{
+    width:90%;
+    max-width:1200px;
+    margin:30px auto;
+    background:#0f172a;
+    border-radius:20px;
+    padding:40px;
+}
+
+.avantages h2{
+    color:#2196f3;
+    margin-bottom:20px;
+}
+
+.avantages ul{
+    margin-left:25px;
+}
+
+.avantages li{
+    margin-bottom:15px;
+    color:#e2e8f0;
+}
+
+/* CTA */
+
+.cta{
+    text-align:center;
+    padding:60px 20px;
+}
+
+.cta h2{
+    color:#2196f3;
+    margin-bottom:20px;
+}
+
+.cta p{
+    max-width:800px;
+    margin:auto;
+    line-height:1.8;
+    color:#cbd5e1;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:25px;
+    background:#2196f3;
+    color:white;
+    text-decoration:none;
+    padding:15px 30px;
+    border-radius:10px;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#1976d2;
+}
+
+/* FOOTER */
+
+footer{
+    text-align:center;
+    padding:30px;
+    border-top:1px solid rgba(255,255,255,.1);
+    color:#94a3b8;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+header h1{
+    font-size:40px;
+}
+
+.services{
+    grid-template-columns:1fr;
+}
+
+.card{
+    padding:25px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>Nos Services</h1>
+
+<p>
+Sky Digital vous accompagne dans votre évolution numérique grâce à des
+services modernes, innovants et adaptés aux besoins des étudiants,
+entrepreneurs, entreprises et passionnés de technologie.
+</p>
+
+</header>
+
+<section class="services">
+
+<div class="card">
+
+<i class="fas fa-code"></i>
+
+<h2>Développement Web</h2>
+
+<p>
+Création de sites vitrines, blogs, portfolios, plateformes
+professionnelles et applications web modernes. Nous utilisons
+les technologies HTML, CSS, JavaScript, PHP, React et d'autres
+outils performants afin de concevoir des solutions rapides,
+sécurisées et adaptées à tous les écrans.
+</p>
+
+</div>
+
+<div class="card">
+
+<i class="fas fa-brain"></i>
+
+<h2>Intelligence Artificielle</h2>
+
+<p>
+Découverte des technologies IA, automatisation des tâches,
+chatbots intelligents, outils de génération de contenu,
+analyse de données et solutions innovantes permettant
+d'améliorer la productivité et l'efficacité des organisations.
+</p>
+
+</div>
+
+<div class="card">
+
+<i class="fas fa-shield-alt"></i>
+
+<h2>Cybersécurité</h2>
+
+<p>
+Protection des systèmes informatiques, sensibilisation
+aux bonnes pratiques de sécurité numérique, prévention
+des cyberattaques et renforcement de la sécurité
+des données personnelles et professionnelles.
+</p>
+
+</div>
+
+<div class="card">
+
+<i class="fas fa-palette"></i>
+
+<h2>Design Graphique</h2>
+
+<p>
+Conception de logos professionnels, affiches,
+cartes de visite, identités visuelles, bannières
+publicitaires et contenus graphiques destinés
+aux réseaux sociaux et aux entreprises.
+</p>
+
+</div>
+
+<div class="card">
+
+<i class="fas fa-chart-line"></i>
+
+<h2>Marketing Digital</h2>
+
+<p>
+Développement de la visibilité sur Internet grâce
+au référencement naturel SEO, aux réseaux sociaux,
+aux campagnes publicitaires et à la création de
+contenus engageants destinés à attirer de nouveaux clients.
+</p>
+
+</div>
+
+<div class="card">
+
+<i class="fas fa-cloud"></i>
+
+<h2>Cloud Computing & Réseaux</h2>
+
+<p>
+Présentation des infrastructures cloud modernes,
+hébergement web, gestion des serveurs,
+réseaux informatiques et technologies permettant
+une collaboration numérique sécurisée et efficace.
+</p>
+
+</div>
+
+</section>
+
+<section class="avantages">
+
+<h2>Pourquoi choisir Sky Digital ?</h2>
+
+<ul>
+
+<li>✔ Expertise dans plusieurs domaines du numérique.</li>
+
+<li>✔ Solutions modernes adaptées aux besoins actuels.</li>
+
+<li>✔ Approche pédagogique claire et accessible.</li>
+
+<li>✔ Technologies innovantes et performantes.</li>
+
+<li>✔ Accompagnement dans la transformation digitale.</li>
+
+<li>✔ Vision tournée vers l'avenir et l'innovation.</li>
+
+</ul>
+
+</section>
+
+<section class="cta">
+
+<h2>Prêt à explorer le monde numérique ?</h2>
+
+<p>
+Découvrez nos domaines d'expertise, développez vos compétences
+et restez à la pointe de l'innovation technologique avec Sky Digital.
+</p>
+
+<a href="contact.html" class="btn">
+Nous contacter
+</a>
+
+</section>
+
+<footer>
+
+© 2026 Sky Digital — Tous droits réservés
+
+</footer>
+
+</body>
+</html>

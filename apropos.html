@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<title>À propos - Sky Digital</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#020617;
+    color:white;
+    line-height:1.8;
+}
+
+section{
+    text-align:center;
+    padding:80px 20px;
+    background:linear-gradient(to right,#021024,#042b5e)
+}
+
+section h1{
+    font-size:60px;
+    color:#2196f3;
+    margin-bottom:20px;
+}
+
+section p{
+    max-width:900px;
+    margin:auto;
+    color:#cbd5e1;
+    font-size:18px;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+    padding:50px 0;
+}
+
+.section{
+    background:#0f172a;
+    border:1px solid rgba(33,150,243,.2);
+    border-radius:20px;
+    padding:35px;
+    margin-bottom:35px;
+    transition:.4s;
+}
+
+.section:hover{
+    transform:translateY(-5px);
+    box-shadow:0 0 25px rgba(33,150,243,.3);
+}
+
+.section h2{
+    color:#2196f3;
+    margin-bottom:20px;
+    font-size:35px;
+}
+
+.section p{
+    color:#e2e8f0;
+    text-align:justify;
+}
+
+.retour{
+    display:inline-block;
+    padding:15px 25px;
+    background:#2196f3;
+    color:white;
+    text-decoration:none;
+    border-radius:10px;
+    margin:30px 0 60px;
+    transition:.3s;
+}
+
+.retour:hover{
+    background:#1b7de0;
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    border-top:1px solid rgba(255,255,255,.1);
+    color:#94a3b8;
+}
+.logo{
+font-size:35px;
+font-weight:bold;
+}
+
+.logo span{
+color:#2196f3;
+}
+
+nav{
+display:flex;
+gap:30px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+}
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 5%;
+position:sticky;
+top:0;
+backdrop-filter:blur(10px);
+background:rgba(0,0,0,.4);
+z-index:1000;
+}
+.actions{
+display:flex;
+gap:10px;
+align-items:center;
+}
+
+.contact-btn{
+background:#2196f3;
+border:none;
+padding:12px 20px;
+border-radius:10px;
+color:white;
+cursor:pointer;
+}
+
+.theme-btn,
+.menu-btn{
+background:#111827;
+border:none;
+color:white;
+padding:12px;
+border-radius:10px;
+cursor:pointer;
+}
+@media(max-width:768px){
+
+section h1{
+    font-size:40px;
+}
+
+.section{
+    padding:25px;
+}
+
+.section h2{
+    font-size:28px;
+}
+
+}
+@media(max-width:900px){
+  nav{
+display:none;
+position:absolute;
+top:80px;
+left:0;
+width:100%;
+background:#020617;
+flex-direction:column;
+padding:20px;
+}
+
+nav.active{
+display:flex;
+}
+.menu-btn{
+display:block;
+}
+}
+
+</style>
+
+</head>
+<body>
+    <header>
+<div class="logo">
+        <span>Sky</span>Digital
+    </div>
+    <nav id="menu">
+        <a href="#Accueil">Accueil</a>
+        <a href="apropos.html"target="_blank">À propos</a>
+        <a href="#Domaines">Domaines</a>
+        <a href="#">Services</a>
+        <a href="#Blog">Blog</a>
+        <a href="#">Contact</a>
+    </nav>
+ <div class="actions">
+        <button class="theme-btn">
+            <i class="fa-solid fa-moon"></i>
+        </button>
+
+        <button class="contact-btn">
+            Nous contacter
+        </button>
+      <button class="menu-btn" id="menuBtn">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+    </div>
+</header>
+
+<section>
+
+<h1>À propos de Sky Digital</h1>
+
+<p>
+Sky Digital est une plateforme dédiée à l'apprentissage, à la découverte et à la compréhension
+des technologies numériques modernes. Notre mission est de rendre le monde du digital plus
+accessible à tous grâce à des contenus éducatifs, informatifs et inspirants.
+</p>
+
+</section>
+
+<div class="container">
+
+<div class="section">
+
+<h2>💻 Développement Web</h2>
+
+<p>
+Le développement web est l'ensemble des techniques permettant de créer des sites internet et des applications accessibles depuis un navigateur web. Aujourd'hui, il constitue l'un des piliers fondamentaux de la transformation numérique des entreprises et des organisations.
+<br><br>
+Le rôle principal du développeur web est de concevoir des plateformes performantes, sécurisées et adaptées aux besoins des utilisateurs. Cela comprend la création d'interfaces modernes, la gestion des bases de données, l'intégration de fonctionnalités interactives et l'optimisation des performances.
+<br><br>
+Les technologies utilisées incluent HTML, CSS, JavaScript, PHP, Python, React, Node.js, Laravel et bien d'autres frameworks modernes. Le développement web permet de créer des sites vitrines, des plateformes e-commerce, des blogs, des réseaux sociaux, des applications de gestion et des systèmes complexes utilisés quotidiennement par des millions de personnes.
+<br><br>
+Dans un monde où la présence en ligne est devenue indispensable, le développement web représente un domaine essentiel pour toute entreprise souhaitant renforcer sa visibilité et améliorer son efficacité.
+</p>
+
+</div>
+
+<div class="section">
+
+<h2>🤖 Intelligence Artificielle</h2>
+
+<p>
+L'intelligence artificielle est une branche de l'informatique qui vise à développer des systèmes capables d'effectuer des tâches nécessitant normalement l'intelligence humaine. Ces systèmes peuvent apprendre à partir de données, reconnaître des modèles, prendre des décisions et résoudre des problèmes complexes.
+<br><br>
+L'IA est aujourd'hui utilisée dans de nombreux secteurs tels que la santé, l'éducation, la finance, l'industrie, la cybersécurité et le marketing. Les assistants virtuels, les systèmes de recommandation, les voitures autonomes et les générateurs de contenu sont quelques exemples concrets de son application.
+<br><br>
+Les principales disciplines de l'intelligence artificielle comprennent le Machine Learning, le Deep Learning, le Traitement du Langage Naturel (NLP), la Vision par Ordinateur et l'IA Générative.
+<br><br>
+Grâce à ses capacités d'automatisation et d'analyse avancée, l'intelligence artificielle transforme profondément les méthodes de travail et ouvre de nouvelles perspectives d'innovation dans tous les domaines du numérique.
+</p>
+
+</div>
+
+<div class="section">
+
+<h2>🔒 Cybersécurité</h2>
+
+<p>
+La cybersécurité regroupe l'ensemble des pratiques, technologies et procédures destinées à protéger les systèmes informatiques, les réseaux et les données contre les attaques, les accès non autorisés et les menaces numériques.
+<br><br>
+Avec l'augmentation constante des cyberattaques, la protection des informations est devenue une priorité majeure pour les entreprises, les administrations et les particuliers. Les spécialistes en cybersécurité analysent les vulnérabilités, mettent en place des mesures de protection et surveillent les infrastructures afin de prévenir les incidents.
+<br><br>
+Les domaines couverts incluent la sécurité réseau, la cryptographie, les tests d'intrusion, la gestion des identités, la sécurité cloud et la réponse aux incidents.
+<br><br>
+Une stratégie de cybersécurité efficace permet de préserver la confidentialité, l'intégrité et la disponibilité des données tout en renforçant la confiance des utilisateurs.
+</p>
+
+</div>
+
+<div class="section">
+
+<h2>🎨 Design Graphique</h2>
+
+<p>
+Le design graphique est l'art de communiquer visuellement des informations, des idées et des messages à travers des éléments graphiques tels que les images, les couleurs, les typographies et les mises en page.
+<br><br>
+Les designers graphiques jouent un rôle essentiel dans la création d'identités visuelles fortes et cohérentes. Ils conçoivent des logos, des affiches, des supports publicitaires, des interfaces utilisateur, des emballages de produits et bien d'autres éléments visuels.
+<br><br>
+Le design graphique ne se limite pas à l'esthétique ; il vise également à améliorer l'expérience utilisateur, à renforcer la reconnaissance d'une marque et à transmettre efficacement un message.
+<br><br>
+Dans l'environnement numérique actuel, le design graphique constitue un élément clé pour attirer l'attention du public et valoriser l'image d'une entreprise ou d'un projet.
+</p>
+
+</div>
+
+<div class="section">
+
+<h2>📈 Marketing Digital</h2>
+
+<p>
+Le marketing digital englobe toutes les stratégies de communication et de promotion réalisées sur Internet afin d'accroître la visibilité d'une marque, d'attirer des clients et de développer les ventes.
+<br><br>
+Les professionnels du marketing digital utilisent différents canaux tels que les moteurs de recherche, les réseaux sociaux, les campagnes publicitaires en ligne, l'email marketing et le marketing de contenu.
+<br><br>
+Le référencement naturel (SEO) permet d'améliorer la position d'un site web dans les résultats de recherche, tandis que les campagnes publicitaires ciblées offrent la possibilité d'atteindre rapidement un public spécifique.
+<br><br>
+Grâce à l'analyse des données et des comportements des utilisateurs, le marketing digital permet d'optimiser les stratégies de communication et de mesurer précisément les résultats obtenus.
+</p>
+
+</div>
+
+<div class="section">
+
+<h2>☁️ Réseaux & Cloud Computing</h2>
+
+<p>
+Les réseaux informatiques permettent aux ordinateurs, serveurs et équipements connectés de communiquer entre eux afin d'échanger des informations et de partager des ressources.
+<br><br>
+Le Cloud Computing représente une évolution majeure qui consiste à fournir des services informatiques via Internet. Ces services incluent le stockage de données, l'hébergement d'applications, la puissance de calcul et de nombreuses solutions professionnelles.
+<br><br>
+Les technologies cloud telles que AWS, Microsoft Azure et Google Cloud offrent une grande flexibilité, une meilleure disponibilité et une réduction des coûts d'infrastructure.
+<br><br>
+Les spécialistes des réseaux et du cloud assurent la conception, le déploiement, la maintenance et la sécurisation des infrastructures numériques utilisées par les entreprises modernes.
+</p>
+
+</div>
+
+<center>
+<a href="index.html" class="retour">
+⬅ Retour à l'accueil
+</a>
+</center>
+
+</div>
+
+<footer>
+© 2026 Sky Digital - Tous droits réservés
+</footer>
+<script src="script.js"></script>
+
+</body>
+</html>
